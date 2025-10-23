@@ -1,0 +1,45 @@
+# --- Unity essentials ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+.sysinfo
+
+# Crash/Reports
+*.stacktrace
+
+# Rider / VS / VSCode / Mac
+.vs/
+.vscode/
+.vsconfig
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.Rider/
+
+# Unity cache
+Assets/AssetStoreTools*
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Packages auto cache
+Packages/manifest.json.lock
+
+# Play mode / artifacts
+*.unityPackage
